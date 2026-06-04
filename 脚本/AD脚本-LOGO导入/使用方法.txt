@@ -1,0 +1,10 @@
+首先先将需要导入到PCB里的图片转换为bmp文件(单色，用win自带的画图打开后另存为就行)
+
+临时使用：
+      点选[文件]-[运行脚本]（快捷键FS），然后点选[浏览]-[来自文件]，打开PCBLogoCreator.PRJSCR。
+一直使用：
+      右上角点选[设置]-[Scripting System]-[Global Projects]，然后点选[安装]-[从文件夹安装]，打开PCBLogoCreator.PRJSCR，然后再点选[文件]-[运行脚本]（快捷键FS）。
+
+然后双击startWin，选中bmp格式的图片后会自动创建一个PCB以存放导入的logo
+
+小提示：快捷键EA可使logo粘贴到其它的层

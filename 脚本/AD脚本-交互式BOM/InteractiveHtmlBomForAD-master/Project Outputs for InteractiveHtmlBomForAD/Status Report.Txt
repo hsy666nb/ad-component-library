@@ -1,0 +1,34 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [InteractiveHtmlBomForAD.PrjScr]
+   Generated File[HMI-HX001 V1.0.GTO]
+   Generated File[HMI-HX001 V1.0.GTP]
+   Generated File[HMI-HX001 V1.0.GTS]
+   Generated File[HMI-HX001 V1.0.GTL]
+   Generated File[HMI-HX001 V1.0.G1]
+   Generated File[HMI-HX001 V1.0.G2]
+   Generated File[HMI-HX001 V1.0.GBL]
+   Generated File[HMI-HX001 V1.0.GBS]
+   Generated File[HMI-HX001 V1.0.GBP]
+   Generated File[HMI-HX001 V1.0.GBO]
+   Generated File[HMI-HX001 V1.0.GM1]
+   Generated File[HMI-HX001 V1.0.GM13]
+   Generated File[HMI-HX001 V1.0.GM15]
+   Generated File[HMI-HX001 V1.0.GKO]
+   Generated File[HMI-HX001 V1.0.GPT]
+   Generated File[HMI-HX001 V1.0.GPB]
+   Generated File[HMI-HX001 V1.0.1]
+   Generated File[HMI-HX001 V1.0.GML]
+   Generated File[HMI-HX001 V1.0.2]
+   Generated File[HMI-HX001 V1.0.3]
+   Generated File[HMI-HX001 V1.0.GD1]
+   Generated File[HMI-HX001 V1.0.GG1]
+   Generated File[HMI-HX001 V1.0.GM]
+   Generated File[HMI-HX001 V1.0.EXTREP]
+   Generated File[HMI-HX001 V1.0.REP]
+
+
+Files Generated   : 25
+Documents Printed : 0
+
+Finished Output Generation At 14:52:30 On 2025/9/26
